@@ -1,0 +1,8 @@
+[[contracts]]
+fqn = "spend_policy::SpendPolicy"
+
+[[contracts]]
+fqn = "identity_registry::IdentityRegistry"
+
+[[contracts]]
+fqn = "clearvault_core::ClearVaultCore"

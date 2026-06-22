@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Secrets — never commit
+.env
+*.pem
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+
+# Rust / Odra build artifacts (contracts/target is multi-GB)
+target/
+wasm/
+
+# Workflow run transcripts (scripts are kept; transcripts are not)
+.workflows/scripts/

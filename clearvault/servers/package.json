@@ -1,0 +1,30 @@
+{
+  "name": "clearvault-x402-servers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ClearVault x402-gated data servers (PriceOracle + SanctionsScreen) — the agent pays per query, settling real CEP-18 transactions on Casper.",
+  "scripts": {
+    "price-oracle": "tsx src/price-oracle.ts",
+    "sanctions-screen": "tsx src/sanctions-screen.ts",
+    "dev": "concurrently -n price,sanctions \"npm:price-oracle\" \"npm:sanctions-screen\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@make-software/casper-x402": "^1.0.0",
+    "@x402/core": "2.14.0",
+    "@x402/express": "2.14.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.10.2",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

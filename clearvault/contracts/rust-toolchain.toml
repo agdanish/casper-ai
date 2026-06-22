@@ -1,0 +1,6 @@
+[toolchain]
+# Odra 2.8.x requires nightly (odra-macros uses #![feature(box_patterns)]).
+# Pinned to the toolchain Odra's own repo builds against.
+channel = "nightly-2026-01-01"
+components = ["rust-src", "rustfmt", "clippy"]
+targets = ["wasm32-unknown-unknown"]
